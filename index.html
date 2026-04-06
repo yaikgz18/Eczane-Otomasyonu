@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Sayfa Başlığı</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 6px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    background-color: #8b959f;
+    color:white
+}
+</style>
+</head>
+<body>
+    <form >
+    <h1>Eczane Kuyruk Paneli</h1>
+    <hr>
+    <p>Müşteri Ad Soyad : 
+        <input id="isim" type="text" required placeholder="ÖRN : Yusuf Açıkgöz ">
+    </p>
+    <p>Reçete No:
+        <input id="receteİd" type="number" required placeholder="Reçete No giriniz">
+    </p>
+    <p>Kategori : 
+        <select  name="Kategori" id="category" >
+        <option value="Ağrı Kesici">Ağrı Kesici</option>
+        <option value="Vitamin">Vitamin</option>
+        <option value="Antibiyotik">Antibiyotik</option>
+        <option value="Ateş Düşürücü">Ateş Düşürücü</option>
+        <option value="Diğer">Diğer</option>
+    </select>
+    </p>
+    <p>Saat : 
+        <input type="text" name="saat" id="saat" placeholder="ÖRN: 10:30">
+    </p>
+    <button onclick="ekleFonk()" type="button" id="ekle" >EKLE</button>
+    <button onclick="temizle()" type="reset" id="temiz">TEMİZLE</button>
+    <p id="msg"></p>
+    <script src="app.js" defer></script>
+    <ul id="list"></ul>
+    </form>
+</body>
+</html>
